@@ -24,7 +24,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026112401;
+$plugin->version   = 2026112402;
 $plugin->requires  = 2024042200;
 $plugin->cron      = 0;
 $plugin->component = 'quizaccess_honestycheck';

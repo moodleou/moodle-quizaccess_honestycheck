@@ -17,6 +17,7 @@
 namespace quizaccess_honestycheck;
 
 use basic_testcase;
+use PHPUnit\Framework\Attributes\CoversClass;
 use quizaccess_honestycheck;
 use stdClass;
 
@@ -31,8 +32,8 @@ require_once($CFG->dirroot . '/mod/quiz/accessrule/honestycheck/rule.php');
  * @package   quizaccess_honestycheck
  * @copyright 2011 The Open University
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- * @covers    \quizaccess_honestycheck
  */
+#[CoversClass(\quizaccess_honestycheck::class)]
 final class rule_test extends basic_testcase {
     public function test_honestycheck_rule(): void {
         $quiz = new stdClass();
