@@ -1,5 +1,13 @@
 # Change log for the The Honesty check quiz access rule
 
+## Changes in 1.9
+
+* This version requires Moodle 5.1 or later (tested on 5.1, 5.2, 5.3 and main).
+* Refactored the quiz access rule implementation and removed the pre-4.2 compatibility work-around.
+* Updated the database schema definition and removed obsolete language strings.
+* Fixed coding style issues in backup/restore, privacy provider and language files.
+* Updated GitHub Actions CI to cover Moodle 5.1, 5.2, 5.3 and main.
+
 ## Changes in 1.8
 
 * This version is compatible with Moodle 5.0 and earlier versions.

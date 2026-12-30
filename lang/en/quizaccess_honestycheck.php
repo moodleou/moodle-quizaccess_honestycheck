@@ -22,9 +22,7 @@
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-
 defined('MOODLE_INTERNAL') || die();
-
 
 $string['honestycheckheader'] = 'Please read the following message';
 $string['honestychecklabel'] = 'I have read and agree to the above statement.';

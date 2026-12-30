@@ -24,11 +24,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2025070900;
-$plugin->requires  = 2024042200;
+$plugin->version   = 2026122200;
+$plugin->requires  = 2025100600;
 $plugin->cron      = 0;
 $plugin->component = 'quizaccess_honestycheck';
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = 'v1.8 for Moodle 4.4+';
+$plugin->release   = 'v1.9 for Moodle 5.1+';
 
 $plugin->outestssufficient = true;
